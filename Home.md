@@ -5,7 +5,7 @@
       appVersion: "1.0.0", // 앱 최신버전. 업데이트 검사 시 사용.
       
       introImage: "intro.jpg", // 인트로 이미지 url
-      introWait: 3 // 인트로 표시 후, 최소 3초를 표시.
+      introWait: 3, // 인트로 표시 후, 최소 3초를 표시.
       
       menu: [
         {
