@@ -53,6 +53,7 @@ start-iphone.php 의 예시
 
 **focusMenu**(depth1, depth2, ...)
 - 현재 페이지의 메뉴위치를 사이드바에서 강조표시할수 있도록.
+- depth1 = false 이면 전부 해제
 
 ## 웹뷰 로드 이벤트
 
@@ -67,7 +68,7 @@ start-iphone.php 의 예시
 
 **헤더**
 - 웹뷰는 HTTP REQUEST 시, 헤더에 아래 정보를 포함한다. 
-- client-name: 365mc-membership-iphonoe
+- client-name: 365mc-membership-iphone
 - client-version: 1.0.0
 
 ## 권한
