@@ -48,13 +48,13 @@ start-iphone.php 의 예시
   
 ## webview 에서 app 으로 호출하는 메소드들
 
-**login**(name)
+**login**(string name)
 - 사이드바에 고객명name이 표시되고, 로그인 버튼 대신 로그아웃 버튼이 표시된다.
 
 **logout**()
 - 로그아웃
 
-**focusMenu**(depth1, depth2, ...)
+**focusMenu**(int depth1, int depth2, ...)
 - 현재 페이지의 메뉴위치를 사이드바에서 강조표시할수 있도록.
 - depth1 = false 이면 전부 해제
 
@@ -65,6 +65,7 @@ start-iphone.php 의 예시
 
 **sns**
 - 기본적인 소셜미디어 어플들의 실행 및 설치안내 지원
+- 안드로이드를 예로 들면, 페북공유하기 intent 접수 시, 페북 어플이 있으면 intent 실행하고, 없으면 플레이스토어로 이동.
 - 카톡, 페이스북, 트위터
 
 ## 웹뷰 기타
