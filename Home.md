@@ -41,4 +41,29 @@
 - 사이드바 렌더링 완료되면 인트로 종료.
 
   
-    
+## webview 에서 app 으로 호출하는 메소드들
+
+**login**(string name)
+- 사이드바에 name이 표시되고, 로그인 버튼 대신 로그아웃 버튼이 표시된다.
+
+**logout**()
+- 로그아웃
+
+## 웹뷰 로드 이벤트
+
+**forcepopup**
+- 주소 문자열에 forcepopup 단어가 있으면 웹뷰가 아니라 브라우저로 연다.
+
+**sns**
+- 기본적인 소셜미디어 어플들의 실행 및 설치안내 지원
+- 카톡, 페이스북, 트위터
+
+## 웹뷰 기타
+
+**헤더**
+- 웹뷰는 HTTP REQUEST 시, 헤더에 아래 정보를 포함한다. 
+- client-name: 365mc-membership-iphonoe
+- client-version: 1.0.0
+
+
+
